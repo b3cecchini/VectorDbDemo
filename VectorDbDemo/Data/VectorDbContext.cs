@@ -27,7 +27,7 @@ namespace VectorDbDemo.Data
                               v => new Vector(v),
                               v => v.ToArray()
                           )
-      );
+                );
 
                 // Let Postgres set the default rather than the application
                 entity.Property(e => e.CreatedAt)
